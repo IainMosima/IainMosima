@@ -8,6 +8,8 @@ For the last two years most of my work has been AI agents in production rather t
 
 I learn by building. Most of what I use now I picked up by shipping something with it, then keeping it running.
 
+**Side project:** [Spaceflix](https://github.com/IainMosima/spaceflix), a home media streamer. Paste a magnet link and watch on any phone, laptop or TV on the Wi-Fi while it downloads, with dub switching in Chrome done by an ffmpeg remux on the server. Next.js, TypeScript, WebTorrent.
+
 **Working with:** Python · Go · TypeScript · FastAPI · Django · React · Next.js · PostgreSQL · pgvector · MongoDB · Redis · AWS · Terraform · Docker · Kubernetes · LangChain · MCP
 
 **Find me:** [Portfolio](https://my-portfolio-six-gamma-22.vercel.app) · [LinkedIn](https://linkedin.com/in/iain-mosima-b5b330211) · iainmosima@gmail.com
